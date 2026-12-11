@@ -10,6 +10,46 @@ namespace MiniWordTests
 {
     public class IssueTestsAsync
     {
+        /// <summary>
+        /// [if statement with boolean (at least not for multi Paragraph) is not working · Issue #105 · mini-software/MiniWord]
+        /// (https://github.com/mini-software/MiniWord/issues/105)
+        /// </summary>
+        [Fact]
+        public async Task TestIssue105()
+        {
+            {
+                var path = PathHelper.GetTempFilePath();
+                var templatePath = PathHelper.GetFile("TestIssue105.docx");
+                var value = new Dictionary<string, object>()
+                {
+                    ["Disolved"] = true,
+                };
+                await MiniWord.SaveAsByTemplateAsync(path, templatePath, value);
+                var xml = Helpers.GetZipFileContent(path, "word/document.xml");
+                Assert.Contains("Inline true branch rendered", xml);
+                Assert.DoesNotContain("Inline false branch rendered", xml);
+                Assert.Contains("Multi paragraph true branch rendered", xml);
+                Assert.DoesNotContain("Multi paragraph false branch rendered", xml);
+                Assert.Contains("Not null branch rendered", xml);
+            }
+
+            {
+                var path = PathHelper.GetTempFilePath();
+                var templatePath = PathHelper.GetFile("TestIssue105.docx");
+                var value = new Dictionary<string, object>()
+                {
+                    ["Disolved"] = false,
+                };
+                await MiniWord.SaveAsByTemplateAsync(path, templatePath, value);
+                var xml = Helpers.GetZipFileContent(path, "word/document.xml");
+                Assert.DoesNotContain("Inline true branch rendered", xml);
+                Assert.Contains("Inline false branch rendered", xml);
+                Assert.DoesNotContain("Multi paragraph true branch rendered", xml);
+                Assert.Contains("Multi paragraph false branch rendered", xml);
+                Assert.Contains("Not null branch rendered", xml);
+            }
+        }
+
         [Fact]
         public async Task TestIssue69()
         {
