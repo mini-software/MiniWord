@@ -1,8 +1,10 @@
-> **Read-only archive.** MiniWord development has moved to
-> [Luovell](https://github.com/mini-software/Luovell/tree/master/src/MiniWord).
-> Please open new issues and pull requests in
-> [Luovell](https://github.com/mini-software/Luovell).
-> The original MiniWord Git history and tags are preserved here.
+# Migration notice: This repository is no longer maintained
+
+**[Go to Luovell on GitHub](https://github.com/mini-software/Luovell)**
+
+As Luovell joins the Apache Incubator, active development of MiniWord continues in Luovell. Please report issues and contribute there. This archive retains its original Git history and tags. The original documentation remains below for reference.
+
+---
 
 <div align="center">
 <p><a href="https://www.nuget.org/packages/MiniWord"><img src="https://img.shields.io/nuget/v/MiniWord.svg" alt="NuGet"></a>  <a href="https://www.nuget.org/packages/MiniWord"><img src="https://img.shields.io/nuget/dt/MiniWord.svg" alt=""></a>

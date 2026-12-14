@@ -1,3 +1,11 @@
+# 迁移公告：本仓库已停止维护
+
+**[前往 Luovell（GitHub）](https://github.com/mini-software/Luovell)**
+
+随着 Luovell 加入 Apache 孵化器，MiniWord 的后续开发已合并到 Luovell。请前往新仓库提交问题或贡献代码。下方保留原说明供参考。
+
+---
+
 <div align="center">
 <p><a href="https://www.nuget.org/packages/MiniWord"><img src="https://img.shields.io/nuget/v/MiniWord.svg" alt="NuGet"></a>  <a href="https://www.nuget.org/packages/MiniWord"><img src="https://img.shields.io/nuget/dt/MiniWord.svg" alt=""></a>
 <a href="https://github.com/mini-software/MiniWord" rel="nofollow"><img src="https://img.shields.io/github/stars/mini-software/MiniWord?logo=github" alt="GitHub stars"></a>
